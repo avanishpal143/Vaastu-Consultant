@@ -1,0 +1,17 @@
+{
+  "name": "Sonam Sandhu Vastu Consultant",
+  "short_name": "Vastu Consultant",
+  "description": "Personalised Vastu Shastra consultations grounded in ancient wisdom and modern spatial science.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCFBF8",
+  "theme_color": "#365C4D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
